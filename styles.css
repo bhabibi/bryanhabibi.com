@@ -84,12 +84,15 @@ a { color: inherit; }
   gap: 16px;
 }
 
-.nav-switcher { display: flex; gap: 8px; }
+.nav-switcher { display: flex; flex-wrap: wrap; gap: 8px; }
 
 .switcher-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   font-size: 12px;
   font-weight: 500;
-  padding: 6px 13px;
+  padding: 5px 12px 5px 6px;
   border-radius: 999px;
   border: 0.5px solid var(--border);
   color: var(--text);
@@ -103,15 +106,23 @@ a { color: inherit; }
   color: #16181b;
   border-color: var(--accent);
 }
-.switcher-ilo {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-}
-.ilo-mascot {
-  width: 18px;
-  height: 18px;
+.switcher-icon {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
   display: block;
+}
+.switcher-icon-contain {
+  border-radius: 0;
+  object-fit: contain;
+}
+.ht-btn-img {
+  max-width: 100%;
+  width: 20px;
+  height: 20px;
+  object-fit: cover;
 }
 
 /* ── Layout shell ──────────────────────────────────────────── */
