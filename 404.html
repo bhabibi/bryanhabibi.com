@@ -12,8 +12,21 @@
   <link rel="stylesheet" href="styles.css" />
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
   <link rel="canonical" href="https://bryanhabibi.com/404" />
+  <script>
+    try {
+      if (localStorage.getItem('ilockedout-announce-dismissed') === '1') {
+        document.documentElement.classList.add('announce-dismissed');
+      }
+    } catch (e) {}
+  </script>
+  <script defer src="announce.js"></script>
 </head>
 <body>
+
+  <aside class="announce" aria-label="Announcement">
+    <a class="announce-link" href="https://ilockedout.com">🔒 Locked out of your Apple Account with no explanation? Join the response <span class="announce-arrow" aria-hidden="true">→</span> ilockedout.com</a>
+    <button type="button" class="announce-dismiss" aria-label="Dismiss announcement">×</button>
+  </aside>
 
   <!-- NAVIGATION -->
   <nav id="navbar">
